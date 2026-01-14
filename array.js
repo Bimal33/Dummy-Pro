@@ -6,6 +6,7 @@ console.log(marks[0]);
 console.log(marks[10]);
 console.log('marks array',marks);
 marks[0]=55
+delete marks[0]
 console.log("marks array after update",marks);
 marks[4]=100
 console.log("marks array after addition",marks);
