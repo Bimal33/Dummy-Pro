@@ -1,0 +1,26 @@
+h1
+{
+    color: white;
+    background-color: aqua;
+    font-size: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, Helvetica, sans-serif;/*fallback mechanism*/
+    font-weight: 400;
+    font-style: italic;
+}
+p
+{
+    /* Text Prop */
+    text-align: center;
+    text-transform: capitalize;
+    text-decoration: solid;
+    /* text-overflow: ellipsis; */
+    text-decoration-color:red;
+    text-decoration-line: line-through;
+    text-decoration-style:dashed ;
+    /* short hand for text decoration */
+    text-decoration: dashed, red, line-through;
+    background-image: url(download\ \(3\).jpg); */
+    background-repeat: no-repeat;
+    background-position: calc(50);
+    background-size: cover;
+}
